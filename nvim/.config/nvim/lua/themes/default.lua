@@ -1,0 +1,1 @@
+/home/arya/.config/nvim/lua/themes/palettes/gruvbox.lua
