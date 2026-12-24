@@ -27,4 +27,13 @@ return {
 		},
 		cmd = "awww img " .. home .. "/Pictures/wallpaper/default/default --transition-fps 60 --transition-type grow",
 	},
+
+	rofi = {
+		dest = {
+			palette = home .. "/.config/rofi/colors/palettes",
+			target = home .. "/.config/rofi/colors/default.rasi",
+		},
+		ext = "rasi",
+		tpl = "rofi.rasi",
+	},
 }

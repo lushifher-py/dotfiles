@@ -1,0 +1,16 @@
+configuration {
+	modes: "drun,run";
+  font: "JetBrainsMono Nerd Font 12";
+	show-icons: true;
+	icon-theme: "Adwaita";
+	drun-display-format: "{name} ";
+	matching: "fuzzy";
+	display-run:"Run";
+	display-drun:"Apps";
+	kb-remove-to-eol: "";
+	kb-accept-entry: "Control+m,Return,KP_Enter";
+	kb-row-up: "Up,Control+k,Control+p";
+	kb-row-down: "Down,Control+j,Control+n";
+}
+
+@theme "~/.config/rofi/theme.rasi"

@@ -78,20 +78,22 @@ hl.define_submap("launch", function()
 end)
 
 --================================================
---theme mode
+--rofi mode
 --===============================================
-hl.bind(mainMod .. " + H", hl.dsp.submap("theme"))
+hl.bind(mainMod .. " + K", hl.dsp.submap("rofi"))
 
-local function theme_set(key, name)
-	hl.bind(key, hl.dsp.exec_cmd("theman set " .. name))
+local function menu_launch(key, cmd)
+	hl.bind(key, hl.dsp.exec_cmd(cmd))
+	hl.bind(key, hl.dsp.submap("reset"))
 end
 
-hl.define_submap("theme", function()
-	theme_set("G", "gruvbox")
-	theme_set("T", "tokyonight")
+hl.define_submap("rofi", function()
+	menu_launch("K", "rofi -show drun")
+	menu_launch("R", "rofi -show run")
 
-	hl.bind("Space", hl.dsp.submap("reset"))
-	hl.bind("Escape", hl.dsp.submap("reset"))
+	--mansuit
+	menu_launch("T", "rofi-theman-menu")
+	menu_launch("W", "rofi-wallman-menu")
 end)
 
 --======================================================
