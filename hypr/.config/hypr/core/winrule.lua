@@ -20,3 +20,12 @@ hl.window_rule({
 
 	no_focus = true,
 })
+
+-- transparent kitty
+hl.window_rule({
+	name = "kitty-transparency",
+	match = {
+		class = "^(kitty)$",
+	},
+	opacity = "0.92 0.92 1.0 override",
+})
