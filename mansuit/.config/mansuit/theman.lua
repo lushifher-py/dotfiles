@@ -19,4 +19,12 @@ return {
 		tpl = "hypr.lua",
 		cmd = "hyprctl reload",
 	},
+
+	awww = {
+		dest = {
+			palette = home .. "/Pictures/wallpaper/palettes",
+			target = home .. "/Pictures/wallpaper/default",
+		},
+		cmd = "awww img " .. home .. "/Pictures/wallpaper/default/default --transition-fps 60 --transition-type grow",
+	},
 }
