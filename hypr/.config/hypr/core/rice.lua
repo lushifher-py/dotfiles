@@ -1,3 +1,15 @@
+--safely call theman protocol
+local ok, colors = pcall(require, "themes.default")
+if not ok or type(colors) ~= "table" then --default colors for fatale
+	colors = {
+		active_border = {
+			"rgba(fabd2fee)",
+			"rgba(fe8019ee)",
+		},
+		inactive_border = "rgba(3c3836aa)",
+	}
+end
+
 hl.config({
 	general = {
 		gaps_in = 5,
@@ -6,10 +18,10 @@ hl.config({
 
 		col = {
 			active_border = {
-				colors = { "rgba(33ccffee)", "rgba(00ff99ee)" },
+				colors = colors.active_border,
 				angle = 45,
 			},
-			inactive_border = "rgba(595959aa)",
+			inactive_border = colors.inactive_border,
 		},
 		resize_on_border = true,
 		allow_tearing = false,
