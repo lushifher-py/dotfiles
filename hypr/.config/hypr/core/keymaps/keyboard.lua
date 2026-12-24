@@ -83,7 +83,7 @@ end)
 hl.bind(mainMod .. " + H", hl.dsp.submap("theme"))
 
 local function theme_set(key, name)
-	hl.bind(key, hl.dsp.exec_cmd("theman " .. name))
+	hl.bind(key, hl.dsp.exec_cmd("theman set " .. name))
 end
 
 hl.define_submap("theme", function()
