@@ -1,6 +1,7 @@
 vim.opt.termguicolors = true
 vim.cmd("colorscheme retrobox")
 vim.opt.synmaxcol = 300
+vim.o.exrc = true
 
 -- sign columns
 vim.opt.number = true

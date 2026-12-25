@@ -36,4 +36,15 @@ return {
 		ext = "rasi",
 		tpl = "rofi.rasi",
 	},
+
+	kitty = {
+		dest = {
+			palette = home .. "/.config/kitty/colors/palettes",
+			target = home .. "/.config/kitty/colors/default.conf",
+		},
+		ext = "conf",
+		tpl = "kitty.conf",
+		proc = "kitty",
+		signal = "USR1",
+	},
 }
