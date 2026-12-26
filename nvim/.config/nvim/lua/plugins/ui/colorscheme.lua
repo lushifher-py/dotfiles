@@ -2,9 +2,7 @@ return {
 	{
 		"ellisonleao/gruvbox.nvim",
 		lazy = true,
-		opts = {
-			-- transparent_mode = true, --enable this after kitty is tranparent
-		},
+		opts = {},
 		config = true,
 	},
 
@@ -13,5 +11,13 @@ return {
 		lazy = true,
 		opts = {},
 		config = true,
+	},
+
+	{
+		"neanias/everforest-nvim",
+		main = "everforest",
+		version = false,
+		lazy = true,
+		opts = {},
 	},
 }
