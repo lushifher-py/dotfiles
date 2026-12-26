@@ -27,4 +27,11 @@ return {
 		laxy = true,
 		opts = {},
 	},
+
+	{
+		"rose-pine/neovim",
+		name = "rose-pine",
+		lazy = false,
+		opts = {},
+	},
 }
