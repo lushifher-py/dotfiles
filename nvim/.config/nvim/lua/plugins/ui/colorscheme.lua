@@ -24,7 +24,7 @@ return {
 	{
 		"catppuccin/nvim",
 		name = "catppuccin",
-		laxy = true,
+		lazy = false,
 		opts = {},
 	},
 
@@ -33,5 +33,11 @@ return {
 		name = "rose-pine",
 		lazy = false,
 		opts = {},
+	},
+
+	{
+		"zenbones-theme/zenbones.nvim",
+		dependencies = "rktjmp/lush.nvim",
+		lazy = false,
 	},
 }

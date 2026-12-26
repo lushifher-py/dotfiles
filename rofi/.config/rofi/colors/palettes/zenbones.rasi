@@ -1,0 +1,15 @@
+* {
+    bg:              #1c1917cc;
+    bg-alt:          #25211faa;
+    fg:              #9da5ab;
+    fg-muted:        #6e6763;
+    accent:          #b4bdc3;
+    accent-alt:      #888f94;
+    border-col:      #332e2b;
+
+    background-color: transparent;
+    text-color:       @fg;
+    margin:           0px;
+    padding:          0px;
+    spacing:          0px;
+  }
