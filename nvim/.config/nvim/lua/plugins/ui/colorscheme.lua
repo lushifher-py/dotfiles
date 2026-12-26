@@ -20,4 +20,11 @@ return {
 		lazy = true,
 		opts = {},
 	},
+
+	{
+		"catppuccin/nvim",
+		name = "catppuccin",
+		laxy = true,
+		opts = {},
+	},
 }

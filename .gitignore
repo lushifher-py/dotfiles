@@ -1,3 +1,4 @@
 #ignore the default<ext> files
 **/themes/default.*
 **/colors/default.*
+lazy_lock.json
