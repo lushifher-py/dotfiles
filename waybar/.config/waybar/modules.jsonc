@@ -1,0 +1,101 @@
+{
+  // icon module
+  "custom/icon": {
+    "format": " ",
+    "tooltip": false,
+  },
+
+  //clock :TODO: add the eww script
+  "clock": {
+    "format": "{:%H:%M}  ",
+    "tooltip": false,
+  },
+
+  //submaps so I dont go insane
+  "hyprland/submap": {
+    "format": "{icon} ",
+    "tooltip": false,
+    "icons": {
+      "nav": " ",
+      "rofi": " ",
+      "launch": "  ",
+      "system": " ⏻ ",
+    },
+  },
+
+  //workspaces
+  "hyprland/workspaces": {
+    "format": "{icon}",
+    "persistent-workspaces": {
+      "*": 5,
+    },
+    "format-icons": {
+      "1": " ",
+      "2": "\ue70c ",
+      "3": " ",
+      "4": " ",
+      "5": " ",
+      "default": "",
+    },
+  },
+
+  // audio
+  "pulseaudio": {
+    "format": "{icon} {volume}%",
+    "format-bluetooth": "{icon}\uf294 {volume}%",
+    "format-muted": "\udb81\udd81",
+    "format-icons": {
+      "headphone": "\uf025",
+      "hands-free": "\uf590",
+      "headset": "\uf590",
+      "phone": "\uf095",
+      "portable": "\uf095",
+      "car": "\uf1b9",
+      "default": ["\uf026", "\uf027", "\uf028"],
+    },
+    "scroll-step": 5,
+    "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+    // "on-click-right": todo add eww,
+    "tooltip": false,
+  },
+
+  // network
+  "network": {
+    "format-wifi": "{icon}",
+    "format-ethernet": "\udb80\ude00 {ifname}",
+    "format-linked": "\udb80\ude00 {ifname} (No IP)",
+    "format-disconnected": "\udb82\udd2d",
+    "format-icons": [
+      "\udb82\udd1f ",
+      "\udb82\udd22 ",
+      "\udb82\udd25 ",
+      "\udb82\udd28 ",
+    ],
+    // "on-click": "eww open --toggle control-center",
+    "tooltip": true,
+    "tooltip-format-wifi": "{essid} ({signalStrength}%)\nIP: {ipaddr}",
+    "tooltip-format-ethernet": "{ifname}\nIP: {ipaddr}",
+    "tooltip-format-disconnected": "Disconnected",
+  },
+
+  // battery
+  "battery": {
+    "states": {
+      "warning": 30,
+      "critical": 15,
+    },
+    "format": "{icon} {capacity}%",
+    "format-charging": "\uf0e7 {capacity}%",
+    "format-plugged": "\uf1e6 {capacity}%",
+    "format-alt": "{icon} {time}",
+    "format-icons": ["\uf244", "\uf243", "\uf242", "\uf241", "\uf240"],
+    "tooltip": true,
+    "tooltip-format": "{timeTo} ({power}W)",
+  },
+
+  // notifications (placeholder until swaync/mako is wired up)
+  "custom/notification": {
+    "format": "\uf0f3 ",
+    "tooltip": false,
+  },
+}

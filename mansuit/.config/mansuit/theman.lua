@@ -56,4 +56,15 @@ return {
 		ext = "conf",
 		tpl = "hyprlock.conf",
 	},
+
+	waybar = {
+		dest = {
+			palette = home .. "/.config/waybar/themes/palettes",
+			target = home .. "/.config/waybar/themes/default.css",
+		},
+		ext = "css",
+		tpl = "waybar-style.css",
+		proc = "waybar",
+		signal = "USR2",
+	},
 }

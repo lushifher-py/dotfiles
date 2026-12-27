@@ -6,5 +6,11 @@ return {
 				unknownAtRules = "ignore",
 			},
 		},
+		less = {
+			validate = true,
+			lint = {
+				unknownAtRules = "ignore",
+			},
+		},
 	},
 }

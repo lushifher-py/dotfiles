@@ -1,3 +1,9 @@
+vim.filetype.add({
+	pattern = {
+		[".*/waybar/.*%.css"] = "less",
+	},
+})
+
 vim.opt.termguicolors = true
 vim.cmd("colorscheme retrobox")
 vim.opt.synmaxcol = 300

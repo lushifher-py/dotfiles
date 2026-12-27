@@ -1,0 +1,13 @@
+{
+  "include": ["~/.config/waybar/modules.jsonc"],
+  "height": 26,
+  "margin-top": 5,
+  "margin-left": 8,
+  "margin-right": 8,
+  "spacing": 6,
+
+  /* module locations */
+  "modules-left": ["custom/icon", "clock", "hyprland/submap"],
+  "modules-center": ["hyprland/workspaces"],
+  "modules-right": ["pulseaudio", "network", "battery", "custom/notification"],
+}

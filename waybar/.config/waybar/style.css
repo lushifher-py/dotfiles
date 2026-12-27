@@ -1,0 +1,151 @@
+@import "themes/default.css";
+
+/* ==========================================================================
+   BASE BAR & RESET (Compact 26px)
+   ========================================================================== */
+* {
+  font-family: "JetBrainsMono Nerd Font", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  border: none;
+  border-radius: 0;
+  min-height: 0;
+}
+
+window#waybar {
+  background-color: transparent;
+  color: @fg0;
+}
+
+tooltip {
+  background-color: @bg0;
+  border: 1px solid @bg2;
+  border-radius: 9px;
+}
+
+tooltip label {
+  color: @fg0;
+  padding: 4px 8px;
+}
+
+/* ==========================================================================
+   FLOATING ISLAND PILLS
+   ========================================================================== */
+#custom-icon,
+#clock,
+#submap,
+#workspaces,
+#pulseaudio,
+#network,
+#battery,
+#custom-notification {
+  background-color: @bg0;
+  color: @fg0;
+  border: 1px solid @bg2;
+  border-radius: 9px;
+  padding: 2px 10px;
+  margin: 0;
+}
+
+/* ==========================================================================
+   LEFT ISLANDS
+   ========================================================================== */
+#custom-icon {
+  color: @accent;
+  font-size: 13px;
+  padding-left: 11px;
+  padding-right: 8px;
+}
+
+#clock {
+  color: @fg0;
+}
+
+#submap {
+  background-color: @accent_alt;
+  color: @bg_dark;
+  border-color: @accent_alt;
+  font-weight: 700;
+}
+
+/* ==========================================================================
+   CENTER ISLAND (Workspaces)
+   ========================================================================== */
+#workspaces {
+  padding: 1px 4px;
+}
+
+#workspaces button {
+  background-color: transparent;
+  color: @muted;
+  border-radius: 7px;
+  padding: 1px 8px;
+  margin: 0 1px;
+  transition: all 0.2s ease;
+}
+
+#workspaces button:not(.empty) {
+  color: @fg1;
+}
+
+#workspaces button:hover {
+  background-color: @bg1;
+  color: @fg0;
+}
+
+#workspaces button.active {
+  background-color: @accent;
+  color: @bg_dark;
+  font-weight: 700;
+}
+
+#workspaces button.urgent {
+  background-color: @red;
+  color: @bg_dark;
+}
+
+/* ==========================================================================
+   RIGHT ISLANDS
+   ========================================================================== */
+#pulseaudio {
+  color: @aqua;
+}
+
+#pulseaudio.muted {
+  color: @muted;
+}
+
+#network {
+  color: @accent_alt;
+  padding-left: 10px;
+  padding-right: 11px;
+}
+
+#network.disconnected {
+  color: @red;
+}
+
+#battery {
+  color: @green;
+}
+
+#battery.charging,
+#battery.plugged {
+  color: @aqua;
+}
+
+#battery.warning:not(.charging) {
+  color: @yellow;
+}
+
+#battery.critical:not(.charging) {
+  background-color: @red;
+  color: @bg_dark;
+  border-color: @red;
+}
+
+#custom-notification {
+  color: @yellow;
+  padding-left: 10px;
+  padding-right: 8px;
+}
