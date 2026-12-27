@@ -109,6 +109,7 @@ local function sys_bind(key, dsp)
 end
 
 hl.define_submap("system", function()
+	sys_bind("L", hl.dsp.exec_cmd("loginctl lock-session"))
 	sys_bind("R", hl.dsp.exec_cmd("hyprctl reload"))
 	sys_bind("S", hl.dsp.exec_cmd("systemctl suspend"))
 	sys_bind("SHIFT + R", hl.dsp.exec_cmd("systemctl reboot"))

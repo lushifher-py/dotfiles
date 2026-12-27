@@ -47,4 +47,13 @@ return {
 		proc = "kitty",
 		signal = "USR1",
 	},
+
+	hyprlock = {
+		dest = {
+			palette = home .. "/.config/hypr/themes/lock-palettes",
+			target = home .. "/.config/hypr/themes/lock-default.conf",
+		},
+		ext = "conf",
+		tpl = "hyprlock.conf",
+	},
 }
