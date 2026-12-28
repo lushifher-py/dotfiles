@@ -1,0 +1,21 @@
+version = 4
+extends = "./prompt.toml"
+
+[palette]
+bg_dark    = "#13111c"
+bg0        = "#191724"
+bg1        = "#1f1d2e"
+bg2        = "#26233a"
+fg0        = "#e0def4"
+fg1        = "#908caa"
+fg2        = "#6e6a86"
+muted      = "#524f67"
+red        = "#eb6f92"
+green      = "#9ccfd8"
+yellow     = "#f6c177"
+blue       = "#31748f"
+purple     = "#c4a7e7"
+aqua       = "#9ccfd8"
+orange     = "#ebbcba"
+accent     = "#ebbcba"
+accent_alt = "#c4a7e7"

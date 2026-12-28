@@ -3,26 +3,6 @@ version = 4
 final_space = true
 
 # ----------------- color palette ----------------------------
-[palette]
-bg_dark = "#11111b"  # Crust
-bg0 = "#1e1e2e"  # Base
-bg1 = "#313244"  # Surface0
-bg2 = "#45475a"  # Surface1
-fg0 = "#cdd6f4"  # Text
-fg1 = "#bac2de"  # Subtext1
-fg2 = "#a6adc8"  # Subtext0
-muted = "#6c7086"  # Overlay0
-red = "#f38ba8"  # Red
-green = "#a6e3a1"  # Green
-yellow = "#f9e2af"  # Yellow
-blue = "#89b4fa"  # Blue
-purple = "#cba6f7"  # Mauve
-aqua = "#94e2d5"  # Teal
-orange = "#fab387"  # Peach
-accent = "#cba6f7"  # Mauve
-accent_alt = "#89b4fa"  # Blue
-
-# ---------------------------------------------------------------
 [transient_prompt]
 foreground = "p:accent"
 background = "transparent"

@@ -76,4 +76,14 @@ return {
 		ext = "css",
 		tpl = "zen-colors.css",
 	},
+
+	ohmyposh = {
+		dest = {
+			palette = home .. "/.config/ohmyposh/themes",
+			target = home .. "/.config/ohmyposh/defualt.toml",
+		},
+		ext = "toml",
+		tpl = "ohmyposh.toml",
+		cmd = "oh-my-posh enable reload",
+	},
 }
