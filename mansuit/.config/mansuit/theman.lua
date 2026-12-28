@@ -67,4 +67,13 @@ return {
 		proc = "waybar",
 		signal = "USR2",
 	},
+
+	zen = {
+		dest = {
+			palette = home .. "/.config/zen/9asfs6gu.Default (release)/chrome/themes/palettes",
+			target = home .. "/.config/zen/9asfs6gu.Default (release)/chrome/themes/default.css",
+		},
+		ext = "css",
+		tpl = "zen-colors.css",
+	},
 }

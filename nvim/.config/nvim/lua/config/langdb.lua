@@ -33,6 +33,7 @@ M.langdb = {
 	jsonc = { ts = false, formatter = "prettier" },
 	yaml = true,
 	toml = { ls = "tombi" },
+	yuck = true,
 	xml = true,
 
 	-- formatting languages go here
