@@ -30,3 +30,12 @@ setopt NUMERIC_GLOB_SORT
 
 #--------------------- prompt ----------------------------------------- 
 eval "$(oh-my-posh init zsh --config $HOME/.config/ohmyposh/defualt.toml)"
+
+
+#--------------------- pluggins ---------------------------------- 
+
+[[ -f "$ZDOTDIR/aliases.zsh" ]]  && source "$ZDOTDIR/aliases.zsh"
+[[ -f "$ZDOTDIR/autocompletion.zsh" ]]  && source "$ZDOTDIR/autocompletion.zsh"
+[[ -f "$ZDOTDIR/binding.zsh" ]]    && source "$ZDOTDIR/binding.zsh"
+[[ -f "$ZDOTDIR/highlight.zsh" ]]  && source "$ZDOTDIR/highlight.zsh"
+

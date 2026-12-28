@@ -65,5 +65,5 @@ type = "text"
 style = "plain"
 foreground = "p:accent"
 background = "transparent"
-foreground_templates = ["{{ if gt .Code 0 }}p:red{{ end }}"]
-template = "❯"
+foreground_templates = ["{{ if eq .Env.POSH_VI_MODE \"NOR\" }}p:yellow{{ end }}", "{{ if eq .Env.POSH_VI_MODE \"VIS\" }}p:aqua{{ end }}", "{{ if gt .Code 0 }}p:red{{ end }}"]
+template = "{{ if eq .Env.POSH_VI_MODE \"NOR\" }}❮{{ else if eq .Env.POSH_VI_MODE \"VIS\" }}❖{{ else }}❯{{ end }}"
