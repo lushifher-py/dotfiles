@@ -27,3 +27,6 @@ setopt HIST_FIND_NO_DUPS
 setopt AUTOCD
 setopt NOBEEP
 setopt NUMERIC_GLOB_SORT
+
+#--------------------- prompt ----------------------------------------- 
+eval "$(oh-my-posh init zsh --config $HOME/.config/ohmyposh/prompt.toml)"

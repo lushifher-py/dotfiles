@@ -1,0 +1,89 @@
+console_title_template = "{{ .Shell }} in {{ .Folder }}"
+version = 4
+final_space = true
+
+# ----------------- color palette ----------------------------
+[palette]
+bg_dark = "#11111b"  # Crust
+bg0 = "#1e1e2e"  # Base
+bg1 = "#313244"  # Surface0
+bg2 = "#45475a"  # Surface1
+fg0 = "#cdd6f4"  # Text
+fg1 = "#bac2de"  # Subtext1
+fg2 = "#a6adc8"  # Subtext0
+muted = "#6c7086"  # Overlay0
+red = "#f38ba8"  # Red
+green = "#a6e3a1"  # Green
+yellow = "#f9e2af"  # Yellow
+blue = "#89b4fa"  # Blue
+purple = "#cba6f7"  # Mauve
+aqua = "#94e2d5"  # Teal
+orange = "#fab387"  # Peach
+accent = "#cba6f7"  # Mauve
+accent_alt = "#89b4fa"  # Blue
+
+# ---------------------------------------------------------------
+[transient_prompt]
+foreground = "p:accent"
+background = "transparent"
+template = "❯"
+foreground_templates = ["{{ if gt .Code 0 }}p:red{{ end }}"]
+
+[secondary_prompt]
+foreground = "p:accent"
+background = "transparent"
+template = "❯❯ "
+
+[[blocks]]
+type = "prompt"
+alignment = "left"
+newline = true
+
+[[blocks.segments]]
+type = "path"
+style = "plain"
+template = "{{ .Path }}"
+background = "transparent"
+foreground = "p:accent_alt"
+foreground_templates = ["{{ if gt .Code 0 }}p:red{{ end }}"]
+
+[blocks.segments.properties]
+style = "full"
+
+[[blocks.segments]]
+type = "git"
+style = "plain"
+background = "transparent"
+foreground = "p:muted"
+template = " {{ .HEAD }}{{ if or (.Working.Changed) (.Staging.Changed) }}*{{ end }} <p:accent>{{ if gt .Behind 0 }}↓{{ end }}{{ if gt .Ahead 0 }}↑{{ end }}</>"
+
+[blocks.segments.properties]
+fetch_status = true
+commit_icon = "@"
+
+[[blocks]]
+type = "rprompt"
+overflow = "hidden"
+
+[[blocks.segments]]
+type = "executiontime"
+style = "plain"
+foreground = "p:yellow"
+background = "transparent"
+template = "{{ .FormattedMs }}"
+
+[blocks.segments.properties]
+threshold = 1000
+
+[[blocks]]
+type = "prompt"
+alignment = "left"
+newline = true
+
+[[blocks.segments]]
+type = "text"
+style = "plain"
+foreground = "p:accent"
+background = "transparent"
+foreground_templates = ["{{ if gt .Code 0 }}p:red{{ end }}"]
+template = "❯"
